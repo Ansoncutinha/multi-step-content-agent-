@@ -1,0 +1,149 @@
+[
+  {
+    "id": "SRC-01",
+    "brandId": "shopzone",
+    "title": "ShopZone Internal Product Catalog (Q4 2026)",
+    "publisher": "ShopZone Merchandising DB",
+    "url": "https://shopzone.example/docs/catalog-q4-2026",
+    "publishedDate": "2026-12-18",
+    "verified": true,
+    "keyFacts": [
+      "The MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD.",
+      "AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case.",
+      "The Dell XPS 13 is priced at $999 and is currently out of stock.",
+      "The iPhone 15 is priced at $699 in stock with 128GB storage."
+    ],
+    "keywords": ["macbook", "air", "m3", "airpods", "pro", "xps", "iphone", "price", "stock", "1099", "249", "999", "699", "16gb", "256gb"]
+  },
+  {
+    "id": "SRC-02",
+    "brandId": "shopzone",
+    "title": "ShopZone Returns, Shipping & Bundle Policy Guide",
+    "publisher": "ShopZone Operations",
+    "url": "https://shopzone.example/policies/2026",
+    "publishedDate": "2026-12-01",
+    "verified": true,
+    "keyFacts": [
+      "ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging.",
+      "Standard shipping is free on orders over $50; express shipping is a flat $15.",
+      "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16."
+    ],
+    "keywords": ["return", "30-day", "restocking", "shipping", "50", "15", "bundle", "8%", "1240.16", "1348", "policy"]
+  },
+  {
+    "id": "SRC-03",
+    "brandId": "shopzone",
+    "title": "Buyer Support Ticket Audit (Nov 2026)",
+    "publisher": "ShopZone Customer Care Analytics",
+    "url": "https://shopzone.example/reports/support-audit-nov-2026",
+    "publishedDate": "2026-12-05",
+    "verified": true,
+    "keyFacts": [
+      "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering.",
+      "Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages."
+    ],
+    "keywords": ["support", "tickets", "1240", "62%", "ram", "storage", "comparison", "24%", "laptop"]
+  },
+  {
+    "id": "SRC-04",
+    "brandId": "shopzone",
+    "title": "Laptop Upgrade & Lifecycle Advisory Note",
+    "publisher": "Everyday Hardware Review",
+    "url": "https://everydayhardware.example/notes/16gb-baseline-2026",
+    "publishedDate": "2026-11-20",
+    "verified": true,
+    "keyFacts": [
+      "16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents.",
+      "Buying in-stock hardware with transparent return policies helps buyers test comfort and noise cancellation within the first 30 days."
+    ],
+    "keywords": ["16gb", "ram", "multitasking", "video", "baseline", "noise", "cancellation", "30 days"]
+  },
+  {
+    "id": "SRC-05",
+    "brandId": "trailpeak",
+    "title": "TrailPeak Field Gear Spec Sheet (Winter 2026)",
+    "publisher": "TrailPeak Gear Lab",
+    "url": "https://trailpeak.example/docs/winter-specs-2026",
+    "publishedDate": "2026-12-10",
+    "verified": true,
+    "keyFacts": [
+      "The RidgeLight 28L Pack weighs 790g, uses recycled 210D ripstop nylon, and costs $149.",
+      "The SummitShield 3L Jacket weighs 340g with taped seams and costs $229.",
+      "The FrostStop Insulated Bottle holds 500ml and costs $34."
+    ],
+    "keywords": ["ridgelight", "28l", "790g", "149", "summitshield", "340g", "229", "froststop", "500ml", "34"]
+  },
+  {
+    "id": "SRC-06",
+    "brandId": "trailpeak",
+    "title": "TrailPeak Shipping, Returns & Bundle Guide",
+    "publisher": "TrailPeak Operations",
+    "url": "https://trailpeak.example/policies/2026",
+    "publishedDate": "2026-12-02",
+    "verified": true,
+    "keyFacts": [
+      "TrailPeak offers a 45-day trail-test return policy with free return shipping labels.",
+      "Ground shipping is free on orders over $75; two-day air is $18.",
+      "Bundling RidgeLight 28L and SummitShield 3L saves 10%, lowering the total from $378 to $340.20."
+    ],
+    "keywords": ["45-day", "return", "shipping", "75", "18", "bundle", "10%", "378", "340.20"]
+  },
+  {
+    "id": "SRC-07",
+    "brandId": "trailpeak",
+    "title": "Alpine Club Winter Daypack Checklist Notes",
+    "publisher": "Cascadia Alpine Notes",
+    "url": "https://cascadiaalpine.example/winter-daypack-2026",
+    "publishedDate": "2026-11-28",
+    "verified": true,
+    "keyFacts": [
+      "Combining shell layers and packs under 1.2kg base weight leaves room for insulated water, traction, and emergency shelter.",
+      "Wide-mouth bottles resist freezing shut longer than narrow sip-valve caps in sub-freezing wind."
+    ],
+    "keywords": ["1.2kg", "base", "weight", "insulated", "water", "bottle", "winter", "freezing"]
+  },
+  {
+    "id": "SRC-08",
+    "brandId": "roastcraft",
+    "title": "RoastCraft Lot Traceability Sheet (Dec 2026)",
+    "publisher": "RoastCraft Green Buying Team",
+    "url": "https://roastcraft.example/lots/dec-2026",
+    "publishedDate": "2026-12-16",
+    "verified": true,
+    "keyFacts": [
+      "Ethiopia Guji Washed (250g) is priced at $18 as a light roast with bergamot and peach notes.",
+      "Colombia Huila Reserve (340g) is priced at $21 as a medium roast with cocoa and toasted almond notes.",
+      "The Precision Gooseneck Kettle holds 900ml with 1°C PID temperature hold and costs $79."
+    ],
+    "keywords": ["ethiopia", "guji", "18", "colombia", "huila", "21", "kettle", "900ml", "79", "roast"]
+  },
+  {
+    "id": "SRC-09",
+    "brandId": "roastcraft",
+    "title": "RoastCraft Roast-to-Ship Fulfillment Policy",
+    "publisher": "RoastCraft Operations",
+    "url": "https://roastcraft.example/policies/fulfillment",
+    "publishedDate": "2026-12-01",
+    "verified": true,
+    "keyFacts": [
+      "Bags ship within 24 hours of roasting, with free shipping on subscriptions over $40.",
+      "Damaged or mis-roasted bags are replaced free within 14 days.",
+      "Pairing any two single-origin bags with a subscription saves 12%."
+    ],
+    "keywords": ["24 hours", "shipping", "40", "14 days", "replaced", "12%", "subscription"]
+  },
+  {
+    "id": "SRC-10",
+    "brandId": "roastcraft",
+    "title": "Specialty Coffee Degassing & Brew Window Memo",
+    "publisher": "RoastCraft Quality Lab",
+    "url": "https://roastcraft.example/lab/degassing-window",
+    "publishedDate": "2026-11-15",
+    "verified": true,
+    "keyFacts": [
+      "Light-roast washed coffees typically reach balanced pour-over extraction between days 5 and 14 post-roast.",
+      "Printing the exact roast date on every bag removes guesswork for home brewers adjusting grind size."
+    ],
+    "keywords": ["light-roast", "washed", "days 5", "14", "roast date", "pour-over", "extraction"]
+  }
+]

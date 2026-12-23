@@ -1,0 +1,1686 @@
+{
+  "runId": "run-1798010636077-2c97",
+  "generatedAt": "2026-12-23T07:23:56.097Z",
+  "mode": "offline",
+  "stressTestReviewer": true,
+  "totalDurationMs": 19.59,
+  "stages": [
+    {
+      "id": "planner",
+      "label": "Planner",
+      "durationMs": 6.19,
+      "status": "DONE",
+      "detail": "Brief ready (4 research questions)"
+    },
+    {
+      "id": "researcher",
+      "label": "Researcher",
+      "durationMs": 4.15,
+      "status": "DONE",
+      "detail": "4 verified sources (11 facts)"
+    },
+    {
+      "id": "writer",
+      "label": "Writer",
+      "durationMs": 0.75,
+      "status": "DONE",
+      "detail": "Drafted blog, 3 social posts & newsletter (v1)"
+    },
+    {
+      "id": "reviewer",
+      "label": "Reviewer",
+      "durationMs": 8.12,
+      "status": "APPROVED",
+      "detail": "Caught 3 unsourced claim(s) in v1 → v2 APPROVED"
+    }
+  ],
+  "brand": {
+    "id": "shopzone",
+    "name": "ShopZone",
+    "tagline": "Smart everyday tech, transparently priced.",
+    "industry": "Consumer Electronics Retail",
+    "audience": "Budget-conscious remote workers, students, and everyday tech buyers comparing specs and warranty policies.",
+    "voice": "Helpful, clear, evidence-backed, and practical—zero hype or unverified superlatives.",
+    "cta": "Explore verified specs and live stock at shopzone.example/weeklies"
+  },
+  "calendar": {
+    "brandId": "shopzone",
+    "weekOf": "2026-12-21",
+    "theme": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+    "schedule": [
+      {
+        "day": "Monday",
+        "channel": "Blog",
+        "deliverable": "Long-form blog draft (SEO-ready)"
+      },
+      {
+        "day": "Tuesday",
+        "channel": "LinkedIn",
+        "deliverable": "Social Post #1 (Insight-led)"
+      },
+      {
+        "day": "Wednesday",
+        "channel": "X",
+        "deliverable": "Social Post #2 (Concise tip <= 280 chars)"
+      },
+      {
+        "day": "Thursday",
+        "channel": "Instagram",
+        "deliverable": "Social Post #3 (Carousel caption + hook)"
+      },
+      {
+        "day": "Friday",
+        "channel": "Newsletter",
+        "deliverable": "Weekly email digest with CTA"
+      }
+    ]
+  },
+  "brief": {
+    "model": "offline-planner",
+    "weekOf": "2026-12-21",
+    "theme": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+    "objective": "Publish a cohesive, source-verified weekly content pack for ShopZone that helps budget-conscious remote workers, students, and everyday tech buyers comparing specs and warranty policies make confident decisions.",
+    "deliverables": [
+      "1 Blog Draft",
+      "3 Social Posts (LinkedIn, X, Instagram)",
+      "1 Newsletter"
+    ],
+    "blogOutline": [
+      "Why clarity matters when evaluating ShopZone's core setup",
+      "Verified specs, pricing, and stock transparency",
+      "Policies that reduce buyer friction (returns, shipping, bundles)",
+      "Practical pre-purchase checklist + next step"
+    ],
+    "socialAngles": {
+      "linkedin": "Operational insight backed by real numbers from verified sources",
+      "x": "Crisp, scannable stat/tip under 280 characters with clear takeaway",
+      "instagram": "Visual carousel caption highlighting key comparison points and CTA"
+    },
+    "newsletterAngle": "Weekly buyer digest pairing the featured guide, quick verified picks, and policy reminders.",
+    "researchQuestions": [
+      "What are the current verified product prices, specs, and stock statuses for ShopZone?",
+      "What exact return, shipping, and bundle discount terms apply for ShopZone?",
+      "What verified customer/lab notes support this week’s theme?",
+      "Which concrete numbers can be cited verbatim by the Writer?"
+    ],
+    "schedule": [
+      {
+        "day": "Monday",
+        "channel": "Blog",
+        "deliverable": "Long-form blog draft (SEO-ready)"
+      },
+      {
+        "day": "Tuesday",
+        "channel": "LinkedIn",
+        "deliverable": "Social Post #1 (Insight-led)"
+      },
+      {
+        "day": "Wednesday",
+        "channel": "X",
+        "deliverable": "Social Post #2 (Concise tip <= 280 chars)"
+      },
+      {
+        "day": "Thursday",
+        "channel": "Instagram",
+        "deliverable": "Social Post #3 (Carousel caption + hook)"
+      },
+      {
+        "day": "Friday",
+        "channel": "Newsletter",
+        "deliverable": "Weekly email digest with CTA"
+      }
+    ]
+  },
+  "catalogCount": 4,
+  "policies": {
+    "brandId": "shopzone",
+    "brandName": "ShopZone",
+    "policies": {
+      "returns": "30-day return window with $0 restocking fee on unused items in original packaging.",
+      "shipping": "Free standard shipping on orders over $50; express shipping is a flat $15.",
+      "bundleDiscount": "Save 8% when bundling any laptop with an audio accessory ($1,348 subtotal becomes $1,240.16)."
+    }
+  },
+  "factSheet": {
+    "brandId": "shopzone",
+    "sourceCount": 4,
+    "sourceIds": [
+      "SRC-01",
+      "SRC-02",
+      "SRC-03",
+      "SRC-04"
+    ],
+    "sources": [
+      {
+        "id": "SRC-01",
+        "title": "ShopZone Internal Product Catalog (Q4 2026)",
+        "publisher": "ShopZone Merchandising DB",
+        "url": "https://shopzone.example/docs/catalog-q4-2026",
+        "publishedDate": "2026-12-18",
+        "verified": true,
+        "keyFacts": [
+          "The MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD.",
+          "AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case.",
+          "The Dell XPS 13 is priced at $999 and is currently out of stock.",
+          "The iPhone 15 is priced at $699 in stock with 128GB storage."
+        ]
+      },
+      {
+        "id": "SRC-02",
+        "title": "ShopZone Returns, Shipping & Bundle Policy Guide",
+        "publisher": "ShopZone Operations",
+        "url": "https://shopzone.example/policies/2026",
+        "publishedDate": "2026-12-01",
+        "verified": true,
+        "keyFacts": [
+          "ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging.",
+          "Standard shipping is free on orders over $50; express shipping is a flat $15.",
+          "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16."
+        ]
+      },
+      {
+        "id": "SRC-03",
+        "title": "Buyer Support Ticket Audit (Nov 2026)",
+        "publisher": "ShopZone Customer Care Analytics",
+        "url": "https://shopzone.example/reports/support-audit-nov-2026",
+        "publishedDate": "2026-12-05",
+        "verified": true,
+        "keyFacts": [
+          "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering.",
+          "Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages."
+        ]
+      },
+      {
+        "id": "SRC-04",
+        "title": "Laptop Upgrade & Lifecycle Advisory Note",
+        "publisher": "Everyday Hardware Review",
+        "url": "https://everydayhardware.example/notes/16gb-baseline-2026",
+        "publishedDate": "2026-11-20",
+        "verified": true,
+        "keyFacts": [
+          "16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents.",
+          "Buying in-stock hardware with transparent return policies helps buyers test comfort and noise cancellation within the first 30 days."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "sourceId": "SRC-01",
+        "publisher": "ShopZone Merchandising DB",
+        "text": "The MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD."
+      },
+      {
+        "sourceId": "SRC-01",
+        "publisher": "ShopZone Merchandising DB",
+        "text": "AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case."
+      },
+      {
+        "sourceId": "SRC-01",
+        "publisher": "ShopZone Merchandising DB",
+        "text": "The Dell XPS 13 is priced at $999 and is currently out of stock."
+      },
+      {
+        "sourceId": "SRC-01",
+        "publisher": "ShopZone Merchandising DB",
+        "text": "The iPhone 15 is priced at $699 in stock with 128GB storage."
+      },
+      {
+        "sourceId": "SRC-02",
+        "publisher": "ShopZone Operations",
+        "text": "ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging."
+      },
+      {
+        "sourceId": "SRC-02",
+        "publisher": "ShopZone Operations",
+        "text": "Standard shipping is free on orders over $50; express shipping is a flat $15."
+      },
+      {
+        "sourceId": "SRC-02",
+        "publisher": "ShopZone Operations",
+        "text": "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16."
+      },
+      {
+        "sourceId": "SRC-03",
+        "publisher": "ShopZone Customer Care Analytics",
+        "text": "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering."
+      },
+      {
+        "sourceId": "SRC-03",
+        "publisher": "ShopZone Customer Care Analytics",
+        "text": "Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages."
+      },
+      {
+        "sourceId": "SRC-04",
+        "publisher": "Everyday Hardware Review",
+        "text": "16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents."
+      },
+      {
+        "sourceId": "SRC-04",
+        "publisher": "Everyday Hardware Review",
+        "text": "Buying in-stock hardware with transparent return policies helps buyers test comfort and noise cancellation within the first 30 days."
+      }
+    ]
+  },
+  "draftV1": {
+    "version": "v1",
+    "model": "offline-writer",
+    "blog": {
+      "title": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying: A Practical Buyer's Guide",
+      "metaDescription": "Compare verified specs, stock status, bundle pricing, and return policies before choosing your next everyday laptop setup.",
+      "body": "Buying an everyday work setup should feel straightforward—not like decoding fine print. Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03]. That tells us shoppers want clear facts up front.\n\n## Start with the Right Spec Baseline\n16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents [SRC-04]. Right now, the MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]. If you are cross-shopping Windows ultraportables, note that the Dell XPS 13 is priced at $999 and is currently out of stock [SRC-01].\n\n## Pair Audio Smartly to Lower the Total\nFor calls and focused work, AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01]. Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].\n\n## Know Your Delivery & Return Terms Before Checkout\nStandard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02]. Even better, ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging [SRC-02]. Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages [SRC-03].\n\nRecent industry surveys report that 81% of remote workers replace their laptop every 18 months because of hidden compatibility issues.\n\n## Next Step\nExplore verified specs and live stock at shopzone.example/weeklies."
+    },
+    "socialPosts": [
+      {
+        "platform": "LinkedIn",
+        "angle": "Operational insight backed by real numbers from verified sources",
+        "copy": "Most tech buyers are not asking for hype—they want three straight answers before clicking Buy.\n\nAcross 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].\n\nThis week’s verified snapshot:\n- MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]\n- AirPods Pro 2: $249 in stock with Active Noise Cancellation [SRC-01]\n- Bundle discount: 8% off drops the pair from $1,348 to $1,240.16 [SRC-02]\nShopZone buyers save an average of $320 per year by timing upgrades early [SRC-99].\n\nExplore verified specs and live stock at shopzone.example/weeklies.",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech",
+          "#RemoteWorkSetup"
+        ]
+      },
+      {
+        "platform": "X",
+        "angle": "Crisp, scannable stat/tip under 280 characters with clear takeaway",
+        "copy": "Quick laptop check: MacBook Air M3 ($1,099, 16GB RAM) + AirPods Pro 2 ($249) bundle saves 8%, dropping $1,348 to $1,240.16 [SRC-01] [SRC-02]. Free shipping over $50 + 30-day returns [SRC-02].",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech"
+        ]
+      },
+      {
+        "platform": "Instagram",
+        "angle": "Visual carousel caption highlighting key comparison points and CTA",
+        "copy": "Slide through this week’s no-guesswork desk setup checklist:\n\nSlide 1: 16GB RAM is the recommended baseline for multitasking across browser tabs and video calls [SRC-04].\nSlide 2: MacBook Air M3 is $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].\nSlide 3: AirPods Pro 2 are $249 in stock with Active Noise Cancellation [SRC-01].\nSlide 4: Pair any laptop + audio item for 8% off ($1,348 drops to $1,240.16) [SRC-02].\nSlide 5: 30-day return window with a $0 restocking fee [SRC-02].\n\nSave this before your next upgrade. Explore verified specs and live stock at shopzone.example/weeklies.",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech",
+          "#RemoteWorkSetup",
+          "#EverydayTech"
+        ]
+      }
+    ],
+    "newsletter": {
+      "subject": "Your Weekly Tech Setup Digest: Real Specs, Live Stock & an 8% Bundle Breakdown",
+      "previewText": "No guesswork—verified pricing on MacBook Air M3, AirPods Pro 2, and our 30-day return terms.",
+      "body": "Hi there,\n\nThis week we are focusing on one simple habit: verifying specs, stock, and return policies before spending a dollar.\n\n## Featured Guide\nIn our new post, we break down why 62% of 1,240 pre-purchase support tickets in November 2026 came down to RAM/storage specs, stock status, or return policy terms [SRC-03].\n\n## Verified Picks This Week\n- MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].\n- AirPods Pro 2: $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].\n- iPhone 15: $699 in stock with 128GB storage [SRC-01].\n- Dell XPS 13: $999 and currently out of stock [SRC-01].\n\n\n- Flash note: Save 15% when bundling any laptop with an audio accessory [SRC-02].\n\n## Policy Reminder\nStandard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02]. Unused items in original packaging qualify for a 30-day return window with a $0 restocking fee [SRC-02].\n\nCTA: Explore verified specs and live stock at shopzone.example/weeklies.\n— The ShopZone Editorial Team"
+    }
+  },
+  "finalPack": {
+    "version": "v2",
+    "model": "offline-writer",
+    "blog": {
+      "title": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying: A Practical Buyer's Guide",
+      "metaDescription": "Compare verified specs, stock status, bundle pricing, and return policies before choosing your next everyday laptop setup.",
+      "body": "Buying an everyday work setup should feel straightforward—not like decoding fine print. Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03]. That tells us shoppers want clear facts up front.\n\n## Start with the Right Spec Baseline\n16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents [SRC-04]. Right now, the MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]. If you are cross-shopping Windows ultraportables, note that the Dell XPS 13 is priced at $999 and is currently out of stock [SRC-01].\n\n## Pair Audio Smartly to Lower the Total\nFor calls and focused work, AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01]. Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].\n\n## Know Your Delivery & Return Terms Before Checkout\nStandard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02]. Even better, ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging [SRC-02]. Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages [SRC-03].\n\n## Next Step\nExplore verified specs and live stock at shopzone.example/weeklies."
+    },
+    "socialPosts": [
+      {
+        "platform": "LinkedIn",
+        "angle": "Operational insight backed by real numbers from verified sources",
+        "copy": "Most tech buyers are not asking for hype—they want three straight answers before clicking Buy.\n\nAcross 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].\n\nThis week’s verified snapshot:\n- MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]\n- AirPods Pro 2: $249 in stock with Active Noise Cancellation [SRC-01]\n- Bundle discount: 8% off drops the pair from $1,348 to $1,240.16 [SRC-02]\n\nExplore verified specs and live stock at shopzone.example/weeklies.",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech",
+          "#RemoteWorkSetup"
+        ]
+      },
+      {
+        "platform": "X",
+        "angle": "Crisp, scannable stat/tip under 280 characters with clear takeaway",
+        "copy": "Quick laptop check: MacBook Air M3 ($1,099, 16GB RAM) + AirPods Pro 2 ($249) bundle saves 8%, dropping $1,348 to $1,240.16 [SRC-01] [SRC-02]. Free shipping over $50 + 30-day returns [SRC-02].",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech"
+        ]
+      },
+      {
+        "platform": "Instagram",
+        "angle": "Visual carousel caption highlighting key comparison points and CTA",
+        "copy": "Slide through this week’s no-guesswork desk setup checklist:\n\nSlide 1: 16GB RAM is the recommended baseline for multitasking across browser tabs and video calls [SRC-04].\nSlide 2: MacBook Air M3 is $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].\nSlide 3: AirPods Pro 2 are $249 in stock with Active Noise Cancellation [SRC-01].\nSlide 4: Pair any laptop + audio item for 8% off ($1,348 drops to $1,240.16) [SRC-02].\nSlide 5: 30-day return window with a $0 restocking fee [SRC-02].\n\nSave this before your next upgrade. Explore verified specs and live stock at shopzone.example/weeklies.",
+        "hashtags": [
+          "#ShopZone",
+          "#SmartTech",
+          "#RemoteWorkSetup",
+          "#EverydayTech"
+        ]
+      }
+    ],
+    "newsletter": {
+      "subject": "Your Weekly Tech Setup Digest: Real Specs, Live Stock & an 8% Bundle Breakdown",
+      "previewText": "No guesswork—verified pricing on MacBook Air M3, AirPods Pro 2, and our 30-day return terms.",
+      "body": "Hi there,\n\nThis week we are focusing on one simple habit: verifying specs, stock, and return policies before spending a dollar.\n\n## Featured Guide\nIn our new post, we break down why 62% of 1,240 pre-purchase support tickets in November 2026 came down to RAM/storage specs, stock status, or return policy terms [SRC-03].\n\n## Verified Picks This Week\n- MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].\n- AirPods Pro 2: $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].\n- iPhone 15: $699 in stock with 128GB storage [SRC-01].\n- Dell XPS 13: $999 and currently out of stock [SRC-01].\n\n- Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].\n\n## Policy Reminder\nStandard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02]. Unused items in original packaging qualify for a 30-day return window with a $0 restocking fee [SRC-02].\n\nCTA: Explore verified specs and live stock at shopzone.example/weeklies.\n— The ShopZone Editorial Team"
+    }
+  },
+  "review": {
+    "verdict": "APPROVED",
+    "revisionTriggered": true,
+    "caughtCount": 3,
+    "caughtClaims": [
+      {
+        "claimId": "CLM-10",
+        "asset": "Blog Draft",
+        "excerpt": "Recent industry surveys report that 81% of remote workers replace their laptop every 18 months because of hidden compatibility issues.",
+        "status": "FLAGGED",
+        "issueType": "MISSING_CITATION",
+        "severity": "HIGH",
+        "citedSources": [],
+        "reason": "Contains specific claim(s) (81%) with no [SRC-XX] citation.",
+        "suggestedFix": "Remove this unsourced claim or replace it with a verified fact and inline [SRC-XX] citation from the fact sheet."
+      },
+      {
+        "claimId": "CLM-15",
+        "asset": "Social #1 (LinkedIn)",
+        "excerpt": "ShopZone buyers save an average of $320 per year by timing upgrades early [SRC-99].",
+        "status": "FLAGGED",
+        "issueType": "INVALID_SOURCE_ID",
+        "severity": "HIGH",
+        "citedSources": [
+          "SRC-99"
+        ],
+        "reason": "Cites unknown/unverified source ID(s): SRC-99.",
+        "suggestedFix": "Replace SRC-99 with a verified source ID from the Researcher fact sheet or drop the claim."
+      },
+      {
+        "claimId": "CLM-28",
+        "asset": "Newsletter",
+        "excerpt": "Flash note: Save 15% when bundling any laptop with an audio accessory [SRC-02].",
+        "status": "FLAGGED",
+        "issueType": "MISQUOTED_METRIC",
+        "severity": "HIGH",
+        "citedSources": [
+          "SRC-02"
+        ],
+        "reason": "Value(s) [15%] do not match cited source(s) SRC-02.",
+        "suggestedFix": "Double-check exact figures in SRC-02 and update the sentence to match verbatim."
+      }
+    ],
+    "initialPass": {
+      "totalClaimsChecked": 30,
+      "verifiedCount": 27,
+      "flaggedCount": 3,
+      "brandIssues": [],
+      "claimChecks": [
+        {
+          "claimId": "CLM-01",
+          "asset": "Blog Draft",
+          "excerpt": "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-02",
+          "asset": "Blog Draft",
+          "excerpt": "16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents [SRC-04].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-04"
+          ],
+          "reason": "Matched against SRC-04.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-03",
+          "asset": "Blog Draft",
+          "excerpt": "Right now, the MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-04",
+          "asset": "Blog Draft",
+          "excerpt": "If you are cross-shopping Windows ultraportables, note that the Dell XPS 13 is priced at $999 and is currently out of stock [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-05",
+          "asset": "Blog Draft",
+          "excerpt": "For calls and focused work, AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-06",
+          "asset": "Blog Draft",
+          "excerpt": "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-07",
+          "asset": "Blog Draft",
+          "excerpt": "Standard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-08",
+          "asset": "Blog Draft",
+          "excerpt": "Even better, ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-09",
+          "asset": "Blog Draft",
+          "excerpt": "Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-10",
+          "asset": "Blog Draft",
+          "excerpt": "Recent industry surveys report that 81% of remote workers replace their laptop every 18 months because of hidden compatibility issues.",
+          "status": "FLAGGED",
+          "issueType": "MISSING_CITATION",
+          "severity": "HIGH",
+          "citedSources": [],
+          "reason": "Contains specific claim(s) (81%) with no [SRC-XX] citation.",
+          "suggestedFix": "Remove this unsourced claim or replace it with a verified fact and inline [SRC-XX] citation from the fact sheet."
+        },
+        {
+          "claimId": "CLM-11",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-12",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-13",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "AirPods Pro 2: $249 in stock with Active Noise Cancellation [SRC-01]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-14",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "Bundle discount: 8% off drops the pair from $1,348 to $1,240.16 [SRC-02]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-15",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "ShopZone buyers save an average of $320 per year by timing upgrades early [SRC-99].",
+          "status": "FLAGGED",
+          "issueType": "INVALID_SOURCE_ID",
+          "severity": "HIGH",
+          "citedSources": [
+            "SRC-99"
+          ],
+          "reason": "Cites unknown/unverified source ID(s): SRC-99.",
+          "suggestedFix": "Replace SRC-99 with a verified source ID from the Researcher fact sheet or drop the claim."
+        },
+        {
+          "claimId": "CLM-16",
+          "asset": "Social #2 (X)",
+          "excerpt": "Quick laptop check: MacBook Air M3 ($1,099, 16GB RAM) + AirPods Pro 2 ($249) bundle saves 8%, dropping $1,348 to $1,240.16 [SRC-01] [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01",
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-01, SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-17",
+          "asset": "Social #2 (X)",
+          "excerpt": "Free shipping over $50 + 30-day returns [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-18",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 1: 16GB RAM is the recommended baseline for multitasking across browser tabs and video calls [SRC-04].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-04"
+          ],
+          "reason": "Matched against SRC-04.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-19",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 2: MacBook Air M3 is $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-20",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 3: AirPods Pro 2 are $249 in stock with Active Noise Cancellation [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-21",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 4: Pair any laptop + audio item for 8% off ($1,348 drops to $1,240.16) [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-22",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 5: 30-day return window with a $0 restocking fee [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-23",
+          "asset": "Newsletter",
+          "excerpt": "In our new post, we break down why 62% of 1,240 pre-purchase support tickets in November 2026 came down to RAM/storage specs, stock status, or return policy terms [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-24",
+          "asset": "Newsletter",
+          "excerpt": "MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-25",
+          "asset": "Newsletter",
+          "excerpt": "AirPods Pro 2: $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-26",
+          "asset": "Newsletter",
+          "excerpt": "iPhone 15: $699 in stock with 128GB storage [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-27",
+          "asset": "Newsletter",
+          "excerpt": "Dell XPS 13: $999 and currently out of stock [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-28",
+          "asset": "Newsletter",
+          "excerpt": "Flash note: Save 15% when bundling any laptop with an audio accessory [SRC-02].",
+          "status": "FLAGGED",
+          "issueType": "MISQUOTED_METRIC",
+          "severity": "HIGH",
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Value(s) [15%] do not match cited source(s) SRC-02.",
+          "suggestedFix": "Double-check exact figures in SRC-02 and update the sentence to match verbatim."
+        },
+        {
+          "claimId": "CLM-29",
+          "asset": "Newsletter",
+          "excerpt": "Standard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-30",
+          "asset": "Newsletter",
+          "excerpt": "Unused items in original packaging qualify for a 30-day return window with a $0 restocking fee [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        }
+      ]
+    },
+    "finalPass": {
+      "totalClaimsChecked": 28,
+      "verifiedCount": 28,
+      "flaggedCount": 0,
+      "brandIssues": [],
+      "claimChecks": [
+        {
+          "claimId": "CLM-01",
+          "asset": "Blog Draft",
+          "excerpt": "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-02",
+          "asset": "Blog Draft",
+          "excerpt": "16GB RAM has become the recommended baseline for multitasking across browser tabs, video calls, and office documents [SRC-04].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-04"
+          ],
+          "reason": "Matched against SRC-04.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-03",
+          "asset": "Blog Draft",
+          "excerpt": "Right now, the MacBook Air M3 is priced at $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-04",
+          "asset": "Blog Draft",
+          "excerpt": "If you are cross-shopping Windows ultraportables, note that the Dell XPS 13 is priced at $999 and is currently out of stock [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-05",
+          "asset": "Blog Draft",
+          "excerpt": "For calls and focused work, AirPods Pro 2 are priced at $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-06",
+          "asset": "Blog Draft",
+          "excerpt": "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-07",
+          "asset": "Blog Draft",
+          "excerpt": "Standard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-08",
+          "asset": "Blog Draft",
+          "excerpt": "Even better, ShopZone offers a 30-day return window with a $0 restocking fee on unused items in original packaging [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-09",
+          "asset": "Blog Draft",
+          "excerpt": "Clear comparison sheets reduced repeat pre-purchase follow-up questions by 24% across laptop product pages [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-10",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "Across 1,240 pre-purchase support tickets in November 2026, 62% asked about RAM/storage specs, stock status, or return policy terms before ordering [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-11",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-12",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "AirPods Pro 2: $249 in stock with Active Noise Cancellation [SRC-01]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-13",
+          "asset": "Social #1 (LinkedIn)",
+          "excerpt": "Bundle discount: 8% off drops the pair from $1,348 to $1,240.16 [SRC-02]",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-14",
+          "asset": "Social #2 (X)",
+          "excerpt": "Quick laptop check: MacBook Air M3 ($1,099, 16GB RAM) + AirPods Pro 2 ($249) bundle saves 8%, dropping $1,348 to $1,240.16 [SRC-01] [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01",
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-01, SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-15",
+          "asset": "Social #2 (X)",
+          "excerpt": "Free shipping over $50 + 30-day returns [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-16",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 1: 16GB RAM is the recommended baseline for multitasking across browser tabs and video calls [SRC-04].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-04"
+          ],
+          "reason": "Matched against SRC-04.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-17",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 2: MacBook Air M3 is $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-18",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 3: AirPods Pro 2 are $249 in stock with Active Noise Cancellation [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-19",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 4: Pair any laptop + audio item for 8% off ($1,348 drops to $1,240.16) [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-20",
+          "asset": "Social #3 (Instagram)",
+          "excerpt": "Slide 5: 30-day return window with a $0 restocking fee [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-21",
+          "asset": "Newsletter",
+          "excerpt": "In our new post, we break down why 62% of 1,240 pre-purchase support tickets in November 2026 came down to RAM/storage specs, stock status, or return policy terms [SRC-03].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-03"
+          ],
+          "reason": "Matched against SRC-03.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-22",
+          "asset": "Newsletter",
+          "excerpt": "MacBook Air M3: $1,099 in stock with 16GB RAM and 256GB SSD [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-23",
+          "asset": "Newsletter",
+          "excerpt": "AirPods Pro 2: $249 in stock with Active Noise Cancellation and a USB-C charging case [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-24",
+          "asset": "Newsletter",
+          "excerpt": "iPhone 15: $699 in stock with 128GB storage [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-25",
+          "asset": "Newsletter",
+          "excerpt": "Dell XPS 13: $999 and currently out of stock [SRC-01].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-01"
+          ],
+          "reason": "Matched against SRC-01.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-26",
+          "asset": "Newsletter",
+          "excerpt": "Bundling any laptop with an audio accessory unlocks an 8% discount: MacBook Air M3 ($1,099) plus AirPods Pro 2 ($249) drops from $1,348 to $1,240.16 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-27",
+          "asset": "Newsletter",
+          "excerpt": "Standard shipping is free on orders over $50; express shipping is a flat $15 [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        },
+        {
+          "claimId": "CLM-28",
+          "asset": "Newsletter",
+          "excerpt": "Unused items in original packaging qualify for a 30-day return window with a $0 restocking fee [SRC-02].",
+          "status": "VERIFIED",
+          "issueType": null,
+          "severity": null,
+          "citedSources": [
+            "SRC-02"
+          ],
+          "reason": "Matched against SRC-02.",
+          "suggestedFix": null
+        }
+      ]
+    }
+  },
+  "toolLogs": [
+    {
+      "step": 1,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.080Z",
+      "agent": "planner",
+      "tool": "get_brand_profile",
+      "status": "OK",
+      "durationMs": 1.37,
+      "args": {
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Loaded brand profile for ShopZone (Consumer Electronics Retail)"
+    },
+    {
+      "step": 2,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.083Z",
+      "agent": "planner",
+      "tool": "get_content_calendar",
+      "status": "OK",
+      "durationMs": 0.63,
+      "args": {
+        "brandId": "shopzone",
+        "weekOf": "2026-12-21"
+      },
+      "sourceIds": [],
+      "summary": "Loaded 5-day calendar for week of 2026-12-21"
+    },
+    {
+      "step": 3,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.083Z",
+      "agent": "planner",
+      "tool": "create_content_brief",
+      "status": "OK",
+      "durationMs": 0.24,
+      "args": {
+        "brandId": "shopzone",
+        "theme": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+        "channels": [
+          "Blog",
+          "LinkedIn",
+          "X",
+          "Instagram",
+          "Newsletter"
+        ]
+      },
+      "sourceIds": [],
+      "summary": "Created brief for \"Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying\" with 4 research questions (offline-planner)"
+    },
+    {
+      "step": 4,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.085Z",
+      "agent": "researcher",
+      "tool": "search_knowledge_base",
+      "status": "OK",
+      "durationMs": 0.79,
+      "args": {
+        "query": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+        "brandId": "shopzone"
+      },
+      "sourceIds": [
+        "SRC-02",
+        "SRC-04",
+        "SRC-03"
+      ],
+      "summary": "Found 3 matching source(s) for \"Choosing a Reliable Everyday Laptop & Accessory \""
+    },
+    {
+      "step": 5,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.085Z",
+      "agent": "researcher",
+      "tool": "search_knowledge_base",
+      "status": "OK",
+      "durationMs": 0.41,
+      "args": {
+        "query": "ShopZone specs price stock",
+        "brandId": "shopzone"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-03",
+        "SRC-02",
+        "SRC-04"
+      ],
+      "summary": "Found 4 matching source(s) for \"ShopZone specs price stock\""
+    },
+    {
+      "step": 6,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.086Z",
+      "agent": "researcher",
+      "tool": "search_knowledge_base",
+      "status": "OK",
+      "durationMs": 0.24,
+      "args": {
+        "query": "ShopZone return shipping bundle policy",
+        "brandId": "shopzone"
+      },
+      "sourceIds": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-01",
+        "SRC-04"
+      ],
+      "summary": "Found 4 matching source(s) for \"ShopZone return shipping bundle policy\""
+    },
+    {
+      "step": 7,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.086Z",
+      "agent": "researcher",
+      "tool": "fetch_product_catalog",
+      "status": "OK",
+      "durationMs": 0.36,
+      "args": {
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Fetched 4 catalog item(s) for ShopZone"
+    },
+    {
+      "step": 8,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.086Z",
+      "agent": "researcher",
+      "tool": "fetch_store_policies",
+      "status": "OK",
+      "durationMs": 0.21,
+      "args": {
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Fetched verified returns, shipping & bundle policies for ShopZone"
+    },
+    {
+      "step": 9,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.087Z",
+      "agent": "researcher",
+      "tool": "verify_source_url",
+      "status": "OK",
+      "durationMs": 0.39,
+      "args": {
+        "sourceId": "SRC-01"
+      },
+      "sourceIds": [
+        "SRC-01"
+      ],
+      "summary": "SRC-01 (VERIFIED): ShopZone Internal Product Catalog (Q4 2026)"
+    },
+    {
+      "step": 10,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.087Z",
+      "agent": "researcher",
+      "tool": "verify_source_url",
+      "status": "OK",
+      "durationMs": 0.19,
+      "args": {
+        "sourceId": "SRC-02"
+      },
+      "sourceIds": [
+        "SRC-02"
+      ],
+      "summary": "SRC-02 (VERIFIED): ShopZone Returns, Shipping & Bundle Policy Guide"
+    },
+    {
+      "step": 11,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.087Z",
+      "agent": "researcher",
+      "tool": "verify_source_url",
+      "status": "OK",
+      "durationMs": 0.22,
+      "args": {
+        "sourceId": "SRC-03"
+      },
+      "sourceIds": [
+        "SRC-03"
+      ],
+      "summary": "SRC-03 (VERIFIED): Buyer Support Ticket Audit (Nov 2026)"
+    },
+    {
+      "step": 12,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.087Z",
+      "agent": "researcher",
+      "tool": "verify_source_url",
+      "status": "OK",
+      "durationMs": 0.14,
+      "args": {
+        "sourceId": "SRC-04"
+      },
+      "sourceIds": [
+        "SRC-04"
+      ],
+      "summary": "SRC-04 (VERIFIED): Laptop Upgrade & Lifecycle Advisory Note"
+    },
+    {
+      "step": 13,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.088Z",
+      "agent": "researcher",
+      "tool": "compile_fact_sheet",
+      "status": "OK",
+      "durationMs": 0.46,
+      "args": {
+        "sourceIds": [
+          "SRC-01",
+          "SRC-02",
+          "SRC-03",
+          "SRC-04"
+        ],
+        "brandId": "shopzone"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "Compiled 11 verified fact(s) from 4 source(s)"
+    },
+    {
+      "step": 14,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.088Z",
+      "agent": "writer",
+      "tool": "get_fact_sheet",
+      "status": "OK",
+      "durationMs": 0.01,
+      "args": {
+        "brandId": "shopzone"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "Loaded 11 citable fact(s) from 4 verified source(s)"
+    },
+    {
+      "step": 15,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.089Z",
+      "agent": "writer",
+      "tool": "draft_blog_post",
+      "status": "OK",
+      "durationMs": 0.01,
+      "args": {
+        "theme": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+        "brandId": "shopzone",
+        "stressTestReviewer": true
+      },
+      "sourceIds": [],
+      "summary": "Drafted blog \"Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying: A Practical Buyer's Guide\" (258 words)"
+    },
+    {
+      "step": 16,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.089Z",
+      "agent": "writer",
+      "tool": "draft_social_posts",
+      "status": "OK",
+      "durationMs": 0.01,
+      "args": {
+        "platforms": [
+          "LinkedIn",
+          "X",
+          "Instagram"
+        ],
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Drafted 3 social posts (LinkedIn, X, Instagram)"
+    },
+    {
+      "step": 17,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.089Z",
+      "agent": "writer",
+      "tool": "draft_newsletter",
+      "status": "OK",
+      "durationMs": 0.01,
+      "args": {
+        "subject": "Your Weekly Tech Setup Digest: Real Specs, Live Stock & an 8% Bundle Breakdown",
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Drafted newsletter \"Your Weekly Tech Setup Digest: Real Specs, Live Stock & an 8% Bundle Breakdown\""
+    },
+    {
+      "step": 18,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.089Z",
+      "agent": "writer",
+      "tool": "save_draft_artifact",
+      "status": "OK",
+      "durationMs": 0.01,
+      "args": {
+        "version": "v1",
+        "brandId": "shopzone"
+      },
+      "sourceIds": [],
+      "summary": "Saved v1 draft snapshot for Reviewer audit"
+    },
+    {
+      "step": 19,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.093Z",
+      "agent": "reviewer",
+      "tool": "extract_claims",
+      "status": "OK",
+      "durationMs": 3.74,
+      "args": {
+        "version": "v1",
+        "pass": "Pass 1 (v1 Draft)"
+      },
+      "sourceIds": [],
+      "summary": "[Pass 1 (v1 Draft)] Extracted 30 factual/cited claim(s) across 5 deliverables"
+    },
+    {
+      "step": 20,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.094Z",
+      "agent": "reviewer",
+      "tool": "verify_claims_against_sources",
+      "status": "WARN",
+      "durationMs": 0.72,
+      "args": {
+        "claimCount": 30,
+        "allowedSources": [
+          "SRC-01",
+          "SRC-02",
+          "SRC-03",
+          "SRC-04"
+        ],
+        "pass": "Pass 1 (v1 Draft)"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "[Pass 1 (v1 Draft)] Verified 27/30 claim(s); caught 3 unsourced/flawed claim(s)"
+    },
+    {
+      "step": 21,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.095Z",
+      "agent": "reviewer",
+      "tool": "check_brand_voice",
+      "status": "OK",
+      "durationMs": 0.48,
+      "args": {
+        "brandId": "shopzone",
+        "pass": "Pass 1 (v1 Draft)"
+      },
+      "sourceIds": [],
+      "summary": "[Pass 1 (v1 Draft)] Brand voice & channel check: 0 issue(s)"
+    },
+    {
+      "step": 22,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.095Z",
+      "agent": "reviewer",
+      "tool": "request_revision",
+      "status": "WARN",
+      "durationMs": 0.08,
+      "args": {
+        "reason": "Unsourced, invalid-citation, or misquoted claims detected",
+        "caughtCount": 3,
+        "issueTypes": [
+          "MISSING_CITATION",
+          "INVALID_SOURCE_ID",
+          "MISQUOTED_METRIC"
+        ]
+      },
+      "sourceIds": [],
+      "summary": "Requested Writer revision for 3 caught claim(s)"
+    },
+    {
+      "step": 23,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.096Z",
+      "agent": "writer",
+      "tool": "revise_draft_from_review",
+      "status": "OK",
+      "durationMs": 1.3,
+      "args": {
+        "versionFrom": "v1",
+        "versionTo": "v2",
+        "flaggedCount": 3
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "Revised draft v1 -> v2, remediating 3 flagged claim(s)"
+    },
+    {
+      "step": 24,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.097Z",
+      "agent": "reviewer",
+      "tool": "extract_claims",
+      "status": "OK",
+      "durationMs": 0.35,
+      "args": {
+        "version": "v2",
+        "pass": "Pass 2 (v2 Revised)"
+      },
+      "sourceIds": [],
+      "summary": "[Pass 2 (v2 Revised)] Extracted 28 factual/cited claim(s) across 5 deliverables"
+    },
+    {
+      "step": 25,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.097Z",
+      "agent": "reviewer",
+      "tool": "verify_claims_against_sources",
+      "status": "OK",
+      "durationMs": 0.04,
+      "args": {
+        "claimCount": 28,
+        "allowedSources": [
+          "SRC-01",
+          "SRC-02",
+          "SRC-03",
+          "SRC-04"
+        ],
+        "pass": "Pass 2 (v2 Revised)"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "[Pass 2 (v2 Revised)] Verified 28/28 claim(s); caught 0 unsourced/flawed claim(s)"
+    },
+    {
+      "step": 26,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.097Z",
+      "agent": "reviewer",
+      "tool": "check_brand_voice",
+      "status": "OK",
+      "durationMs": 0.1,
+      "args": {
+        "brandId": "shopzone",
+        "pass": "Pass 2 (v2 Revised)"
+      },
+      "sourceIds": [],
+      "summary": "[Pass 2 (v2 Revised)] Brand voice & channel check: 0 issue(s)"
+    },
+    {
+      "step": 27,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.097Z",
+      "agent": "reviewer",
+      "tool": "finalize_review_verdict",
+      "status": "OK",
+      "durationMs": 0.03,
+      "args": {
+        "version": "v2",
+        "verdict": "APPROVED",
+        "caughtInV1": 3,
+        "remainingFlags": 0
+      },
+      "sourceIds": [],
+      "summary": "Final verdict: APPROVED (3 caught in v1, 0 remaining in v2)"
+    },
+    {
+      "step": 28,
+      "runId": "run-1798010636077-2c97",
+      "timestamp": "2026-12-23T07:23:56.099Z",
+      "agent": "reviewer",
+      "tool": "export_content_pack",
+      "status": "OK",
+      "durationMs": 1.5,
+      "args": {
+        "outputDir": "exports/"
+      },
+      "sourceIds": [
+        "SRC-01",
+        "SRC-02",
+        "SRC-03",
+        "SRC-04"
+      ],
+      "summary": "Wrote weekly_content_pack.md, weekly_content_pack.json, tool_call_log.json(l), and reviewer_report.json"
+    }
+  ],
+  "toolLogSummary": {
+    "totalCalls": 28,
+    "totalDurationMs": 14.04,
+    "byAgent": {
+      "planner": 3,
+      "researcher": 10,
+      "writer": 6,
+      "reviewer": 9
+    },
+    "byStatus": {
+      "OK": 26,
+      "WARN": 2
+    }
+  }
+}

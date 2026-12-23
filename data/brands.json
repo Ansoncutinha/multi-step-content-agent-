@@ -1,0 +1,158 @@
+[
+  {
+    "id": "shopzone",
+    "name": "ShopZone",
+    "tagline": "Smart everyday tech, transparently priced.",
+    "industry": "Consumer Electronics Retail",
+    "audience": "Budget-conscious remote workers, students, and everyday tech buyers comparing specs and warranty policies.",
+    "voice": "Helpful, clear, evidence-backed, and practical—zero hype or unverified superlatives.",
+    "cta": "Explore verified specs and live stock at shopzone.example/weeklies",
+    "forbiddenPhrases": [
+      "guaranteed to last forever",
+      "miracle device",
+      "beats every competitor",
+      "scientifically proven to make you smarter"
+    ],
+    "defaultWeekOf": "2026-12-21",
+    "defaultTheme": "Choosing a Reliable Everyday Laptop & Accessory Setup Without Overpaying",
+    "channels": ["Blog", "LinkedIn", "X", "Instagram", "Newsletter"],
+    "hashtags": ["#ShopZone", "#SmartTech", "#RemoteWorkSetup", "#EverydayTech"],
+    "catalog": [
+      {
+        "sku": "SZ-MBA-M3",
+        "name": "MacBook Air M3",
+        "category": "Laptops",
+        "priceUsd": 1099,
+        "inStock": true,
+        "specs": "16GB RAM, 256GB SSD, 13.6-inch Liquid Retina display"
+      },
+      {
+        "sku": "SZ-APP-2",
+        "name": "AirPods Pro 2",
+        "category": "Audio",
+        "priceUsd": 249,
+        "inStock": true,
+        "specs": "Active Noise Cancellation, USB-C charging case"
+      },
+      {
+        "sku": "SZ-IPH-15",
+        "name": "iPhone 15",
+        "category": "Phones",
+        "priceUsd": 699,
+        "inStock": true,
+        "specs": "128GB storage, 6.1-inch OLED, USB-C"
+      },
+      {
+        "sku": "SZ-XPS-13",
+        "name": "Dell XPS 13",
+        "category": "Laptops",
+        "priceUsd": 999,
+        "inStock": false,
+        "specs": "16GB RAM, 512GB SSD, 13.4-inch FHD+ display"
+      }
+    ],
+    "policies": {
+      "returns": "30-day return window with $0 restocking fee on unused items in original packaging.",
+      "shipping": "Free standard shipping on orders over $50; express shipping is a flat $15.",
+      "bundleDiscount": "Save 8% when bundling any laptop with an audio accessory ($1,348 subtotal becomes $1,240.16)."
+    }
+  },
+  {
+    "id": "trailpeak",
+    "name": "TrailPeak",
+    "tagline": "Lightweight gear tested on real ridgelines.",
+    "industry": "Outdoor Gear & Apparel",
+    "audience": "Weekend hikers, thru-hikers, and trail runners who care about pack weight and durability.",
+    "voice": "Grounded, outdoors-savvy, concise, and backed by field test notes.",
+    "cta": "Browse the winter daypack checklist at trailpeak.example/checklist",
+    "forbiddenPhrases": [
+      "indestructible",
+      "works in all weather on earth",
+      "zero blisters guaranteed"
+    ],
+    "defaultWeekOf": "2026-12-21",
+    "defaultTheme": "Cutting Daypack Weight for Winter Ridge Hikes Without Losing Safety",
+    "channels": ["Blog", "LinkedIn", "X", "Instagram", "Newsletter"],
+    "hashtags": ["#TrailPeak", "#WinterHiking", "#UltralightGear", "#PackSmart"],
+    "catalog": [
+      {
+        "sku": "TP-PACK-28",
+        "name": "RidgeLight 28L Pack",
+        "category": "Packs",
+        "priceUsd": 149,
+        "inStock": true,
+        "specs": "790g base weight, recycled 210D ripstop nylon, ice-axe loop"
+      },
+      {
+        "sku": "TP-SHELL-3L",
+        "name": "SummitShield 3L Jacket",
+        "category": "Apparel",
+        "priceUsd": 229,
+        "inStock": true,
+        "specs": "340g weight, taped seams, helmet-compatible hood"
+      },
+      {
+        "sku": "TP-FLASK-500",
+        "name": "FrostStop Insulated Bottle",
+        "category": "Hydration",
+        "priceUsd": 34,
+        "inStock": true,
+        "specs": "500ml stainless steel, wide mouth for winter gloves"
+      }
+    ],
+    "policies": {
+      "returns": "45-day trail-test return policy with free return shipping labels.",
+      "shipping": "Free ground shipping on orders over $75; two-day air is $18.",
+      "bundleDiscount": "Save 10% on the RidgeLight 28L + SummitShield 3L bundle ($378 subtotal becomes $340.20)."
+    }
+  },
+  {
+    "id": "roastcraft",
+    "name": "RoastCraft",
+    "tagline": "Small-batch coffee roasted to order with full lot traceability.",
+    "industry": "Specialty Coffee Roaster",
+    "audience": "Home pour-over brewers and small offices looking for transparent origin pricing.",
+    "voice": "Warm, knowledgeable, approachable, and transparent about roast dates and farm sourcing.",
+    "cta": "Check this week's roast schedule at roastcraft.example/roasts",
+    "forbiddenPhrases": [
+      "healthiest coffee alive",
+      "cures morning fatigue",
+      "world's single best bean"
+    ],
+    "defaultWeekOf": "2026-12-21",
+    "defaultTheme": "Why Roast-Date Transparency Changes Your Morning Pour-Over",
+    "channels": ["Blog", "LinkedIn", "X", "Instagram", "Newsletter"],
+    "hashtags": ["#RoastCraft", "#SpecialtyCoffee", "#PourOver", "#DirectTrade"],
+    "catalog": [
+      {
+        "sku": "RC-ETH-250",
+        "name": "Ethiopia Guji Washed (250g)",
+        "category": "Single Origin",
+        "priceUsd": 18,
+        "inStock": true,
+        "specs": "Light roast, bergamot and peach tasting notes, washed process"
+      },
+      {
+        "sku": "RC-COL-340",
+        "name": "Colombia Huila Reserve (340g)",
+        "category": "Single Origin",
+        "priceUsd": 21,
+        "inStock": true,
+        "specs": "Medium roast, cocoa and toasted almond notes, honey process"
+      },
+      {
+        "sku": "RC-KETTLE-900",
+        "name": "Precision Gooseneck Kettle",
+        "category": "Brew Gear",
+        "priceUsd": 79,
+        "inStock": true,
+        "specs": "900ml capacity, 1°C PID temperature hold, stainless interior"
+      }
+    ],
+    "policies": {
+      "returns": "Freshness guarantee: damaged or mis-roasted bags replaced free within 14 days.",
+      "shipping": "Ships within 24 hours of roasting; free shipping on subscriptions over $40.",
+      "bundleDiscount": "Save 12% when pairing any two single-origin bags with a subscription."
+    }
+  }
+]

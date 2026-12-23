@@ -1,0 +1,15 @@
+{
+  "name": "multi-step-content-agent",
+  "version": "1.0.0",
+  "description": "Quest 1: Multi-step content agent (planner -> researcher -> writer -> reviewer) that produces a weekly content pack with logged tool calls and unsourced-claim catches.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "generate": "node src/run.js",
+    "generate:offline": "node src/run.js --offline",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

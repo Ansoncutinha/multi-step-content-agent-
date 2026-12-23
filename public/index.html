@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-Step Content Agent — Weekly Content Pack</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero card">
+      <div class="hero-top">
+        <div>
+          <div class="eyebrow">
+            <span class="quest-label">QUEST 1</span>
+            <span class="pill pill-accent">MULTI-STEP AGENT</span>
+            <span id="modeBadge" class="pill pill-muted">OFFLINE</span>
+          </div>
+          <h1>Multi-step content agent</h1>
+          <p class="subtitle">Planner, researcher, writer, and reviewer working together to produce a source-verified weekly content pack with full tool-call logs and unsourced-claim catches.</p>
+        </div>
+        <div class="xp-chip">+300 XP</div>
+      </div>
+
+      <form id="runForm" class="controls">
+        <label class="field">
+          <span>Brand</span>
+          <select id="brandSelect"></select>
+        </label>
+        <label class="field field-grow">
+          <span>Weekly Theme (optional override)</span>
+          <input id="themeInput" type="text" placeholder="Leave blank to use brand's default weekly theme" />
+        </label>
+        <label class="toggle">
+          <input id="stressTestToggle" type="checkbox" checked />
+          <span>Stress-test Reviewer (inject unsourced claims in v1)</span>
+        </label>
+        <button id="runBtn" type="submit" class="btn btn-primary">Run Content Agent</button>
+      </form>
+    </header>
+
+    <section class="pipeline card" aria-label="Agent Pipeline">
+      <div class="section-head">
+        <h2>Pipeline Execution</h2>
+        <span id="runMeta" class="muted">Loading latest pack...</span>
+      </div>
+      <div id="stageStrip" class="stage-strip"></div>
+    </section>
+
+    <section class="kpi-grid" aria-label="Summary Metrics">
+      <div class="kpi card">
+        <div class="kpi-label">Deliverables</div>
+        <div id="kpiDeliverables" class="kpi-value">—</div>
+        <div class="kpi-sub">1 blog · 3 social · 1 newsletter</div>
+      </div>
+      <div class="kpi card">
+        <div class="kpi-label">Tool Calls Logged</div>
+        <div id="kpiToolCalls" class="kpi-value">—</div>
+        <div id="kpiDuration" class="kpi-sub">— ms total</div>
+      </div>
+      <div class="kpi card kpi-alert">
+        <div class="kpi-label">Reviewer Catches (v1)</div>
+        <div id="kpiCatches" class="kpi-value">—</div>
+        <div id="kpiCatchesSub" class="kpi-sub">Unsourced / flawed claims</div>
+      </div>
+      <div class="kpi card kpi-good">
+        <div class="kpi-label">Final Verdict</div>
+        <div id="kpiVerdict" class="kpi-value">—</div>
+        <div id="kpiVerdictSub" class="kpi-sub">After remediation pass</div>
+      </div>
+    </section>
+
+    <section class="workspace card">
+      <div class="tabs-bar">
+        <nav class="tabs" role="tablist">
+          <button class="tab active" data-tab="pack" type="button">Content Pack</button>
+          <button class="tab" data-tab="review" type="button">Reviewer Catches <span id="tabCatchCount" class="badge">0</span></button>
+          <button class="tab" data-tab="logs" type="button">Tool Call Log <span id="tabLogCount" class="badge">0</span></button>
+          <button class="tab" data-tab="markdown" type="button">Markdown Document</button>
+        </nav>
+        <div class="export-links">
+          <a href="/api/export/weekly_content_pack.md" class="btn btn-ghost btn-sm">Download .md</a>
+          <a href="/api/export/tool_call_log.json" class="btn btn-ghost btn-sm">Tool Logs .json</a>
+          <a href="/api/export/reviewer_report.json" class="btn btn-ghost btn-sm">Review .json</a>
+        </div>
+      </div>
+
+      <div id="tab-pack" class="tab-panel active">
+        <div class="pack-toolbar">
+          <div class="segmented" role="group" aria-label="Draft version">
+            <button type="button" class="seg-btn active" data-version="final">v2 Final (Approved)</button>
+            <button type="button" class="seg-btn" data-version="v1">v1 Raw Draft (Pre-review)</button>
+          </div>
+          <span id="versionHint" class="muted">Showing source-verified final pack.</span>
+        </div>
+        <div id="packContent" class="pack-content"></div>
+      </div>
+
+      <div id="tab-review" class="tab-panel">
+        <div id="reviewContent"></div>
+      </div>
+
+      <div id="tab-logs" class="tab-panel">
+        <div class="log-toolbar">
+          <div class="filter-chips" id="agentFilters">
+            <button type="button" class="chip active" data-agent="all">All</button>
+            <button type="button" class="chip" data-agent="planner">planner</button>
+            <button type="button" class="chip" data-agent="researcher">researcher</button>
+            <button type="button" class="chip" data-agent="writer">writer</button>
+            <button type="button" class="chip" data-agent="reviewer">reviewer</button>
+          </div>
+          <span id="logSummaryText" class="muted"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Agent</th>
+                <th>Tool</th>
+                <th>Status</th>
+                <th>Time (ms)</th>
+                <th>Sources</th>
+                <th>Summary</th>
+              </tr>
+            </thead>
+            <tbody id="logsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tab-markdown" class="tab-panel">
+        <div class="md-toolbar">
+          <span class="muted">Generated document: <code>exports/weekly_content_pack.md</code></span>
+          <button id="copyMdBtn" type="button" class="btn btn-ghost btn-sm">Copy Markdown</button>
+        </div>
+        <pre id="markdownPreview" class="code-box"></pre>
+      </div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
